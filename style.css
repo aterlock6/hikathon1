@@ -1,0 +1,72 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: white;
+    color: black;
+}
+
+/* Page layout */
+body {
+    display: flex;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 200px;
+    padding: 15px;
+    border: 2px solid black;
+    margin: 10px;
+}
+
+/* Main content */
+.main {
+    flex: 1;
+    padding: 20px;
+}
+
+/* Header */
+header {
+    text-align: center;
+    border: 2px solid black;
+    padding: 15px;
+}
+
+/* Search box */
+input {
+    display: block;
+    width: 80%;
+    padding: 10px;
+    margin: 20px auto;
+}
+
+/* District cards */
+.districts {
+    display: flex;
+    gap: 15px;
+}
+
+.district-card {
+    flex: 1;
+    border: 2px solid black;
+    padding: 25px;
+    text-align: center;
+}
+
+/* Simple mobile layout */
+@media (max-width: 650px) {
+    body {
+        display: block;
+    }
+
+    .sidebar {
+        width: auto;
+    }
+
+    .districts {
+        display: block;
+    }
+
+    .district-card {
+        margin-bottom: 10px;
+    }
+}
